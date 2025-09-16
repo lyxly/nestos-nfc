@@ -1,0 +1,112 @@
+lockfile-repos:
+- everything
+- EPOL
+- NestOS-For-Container
+- NestOS_For-Container_extra
+
+packages:
+- kernel
+- systemd
+- systemd-container
+- rpm-ostree
+- ignition 
+- afterburn afterburn-dracut
+- bootupd
+- nestos-installer nestos-installer-bootinfra
+- ssh-key-dir
+- zram-generator
+- git-core
+- ctyunos-repos
+- openssl
+- linux-firmware
+- nss-altfiles
+- fwupd
+- efibootmgr shim
+- NetworkManager hostname
+- NetworkManager-team
+- NetworkManager-cloud-setup 
+- iproute 
+- iptables nftables
+- socat net-tools bind-utils
+- ipcalc
+- gnupg2
+- rsync
+- dracut-network
+- clevis  clevis-dracut clevis-systemd
+- catatonit
+- fuse-overlayfs
+- slirp4netns
+- containernetworking-plugins
+- skopeo
+- toolbox
+- crun
+- dnsmasq
+- netavark
+- polkit
+- nfs-utils-min
+- adcli
+- wireguard-tools
+- btrfs-progs
+- libsss_sudo
+- sssd-client sssd-ad sssd-ipa sssd-krb5 sssd-ldap
+- attr
+- ncurses
+- fuse-sshfs
+- console-login-helper-messages-motdgen
+- console-login-helper-messages-issuegen
+- console-login-helper-messages-profile
+- kbd
+- irqbalance
+- curl
+- audit
+- chrony
+- cifs-utils
+- cloud-utils-growpart
+- cryptsetup
+- e2fsprogs
+- lvm2
+- mdadm
+- sg3_utils
+- xfsprogs
+- passwd
+- shadow-utils
+- acl
+- selinux-policy-targeted
+- logrotate
+- stalld
+- tzdata
+- bash-completion
+- coreutils
+- jq
+- less
+- sudo
+- vim-minimal
+- bsdtar
+- bzip2
+- gzip
+- tar
+- xz
+- zstd
+- kexec-tools
+- openssh-clients openssh-server
+- lsof
+- libnetfilter_cthelper
+- libnetfilter_cttimeout
+- libnetfilter_queue
+- conntrack-tools
+- containerd
+- kubernetes
+- kubernetes-client
+- kubernetes-help
+- kubernetes-kubeadm
+- kubernetes-kubelet
+- kubernetes-master
+- kubernetes-node
+- libcgroup
+- cri-tools
+
+packages-aarch64:
+- grub2-efi-aa64
+packages-x86_64:
+- grub2 grub2-efi-x64
+- microcode_ctl

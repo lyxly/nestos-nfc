@@ -1,0 +1,20 @@
+{
+  "ignition": {
+    "version": "3.0.0"
+  },
+  "passwd": {
+    "users": [
+      {
+        "name": "nest",
+        "gecos": "NestOS Admin",
+        "groups": [
+          "adm",
+          "sudo",
+          "systemd-journal",
+          "wheel",
+          "docker"
+        ]
+      }
+    ]
+  }
+}

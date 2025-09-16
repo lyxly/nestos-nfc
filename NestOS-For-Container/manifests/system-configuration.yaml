@@ -1,0 +1,16 @@
+# These are packages that are related to configuring parts of the system.
+# It is intended to be kept generic.
+
+postprocess:
+  # Mask systemd-repart. Ignition is responsible for partition setup on first
+  # boot and does not use systemd-repart currently. See also
+  # https://github.com/coreos/fedora-coreos-tracker/issues/570
+  - |
+    #!/usr/bin/env bash
+    set -x
+    systemctl mask systemd-repart.service
+  - |
+    #!/usr/bin/env bash
+    set -x
+    #ln -sf /usr/bin/vim /usr/bin/vi
+    echo "add vim if needed"

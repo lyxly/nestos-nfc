@@ -1,0 +1,7 @@
+variant: nestos
+version: 1.0.0
+systemd:
+  units:
+    - name: dnsmasq.service
+      mask: false
+      enabled: true

@@ -1,0 +1,16 @@
+variant: nestos
+version: 1.0.0
+systemd:
+  units:
+    - name: touch@.service
+      contents: |
+        [Service]
+        Type=oneshot
+        ExecStart=/bin/touch /run/%i
+        RemainAfterExit=yes
+        [Install]
+        WantedBy=multi-user.target
+    - name: touch@foo.service
+      enabled: true
+    - name: podman.socket
+      enabled: true

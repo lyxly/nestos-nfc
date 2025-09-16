@@ -1,0 +1,1 @@
+The remote repo configure is configured with ignition(ign2distro.sh).

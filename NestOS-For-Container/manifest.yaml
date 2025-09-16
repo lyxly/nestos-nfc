@@ -1,0 +1,6 @@
+variables:
+  stream: 2507
+
+releasever: "25.07"
+
+include: manifests/nestos.yaml

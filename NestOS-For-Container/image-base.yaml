@@ -1,0 +1,22 @@
+# This file is shared by all streams. For a stream-specific change, use
+# image.yaml instead.
+
+# Target disk size in GB.
+# Make it at least 10G because we want the rootfs to be at least 8G:
+# size: 10
+# stanard release for clound native vm
+size: 40
+
+extra-kargs:
+    # Disable SMT on systems vulnerable to MDS or any similar future issue.
+    - mitigations=auto,nosmt
+
+# Disable networking by default on firstboot. We can drop this once nosa stops
+# defaulting to `ip=auto rd.neednet=1` when it doesn't see this key.
+ignition-network-kcmdline: []
+
+# Optional remote by which to prefix the deployed OSTree ref
+ostree-remote: CTyunOS-CII
+
+# 可选xz  zstd  默认gzip
+compressor: gzip

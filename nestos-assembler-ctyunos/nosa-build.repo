@@ -1,0 +1,25 @@
+[ctyunos-4-25.07-everything]
+name=ctyunos-4-25.07-everything
+enabled=1
+metadata_expire=1m
+baseurl=https://repo.ctyun.cn/testting/ctyunos-4-25.07/everything/$basearch/
+gpgcheck=0
+priority=4
+skip_if_unavailable=False
+
+[selfcompile]
+name=ctyunos-4-25.07-selfcompile
+enabled=1
+metadata_expire=1m
+baseurl=http://192.168.122.104:58145/$basearch/
+gpgcheck=0
+priority=1
+skip_if_unavailable=False
+
+[ctyunos-4-25.07-update]
+name=CTyunOS 24.06-update
+baseurl=http://121.237.176.8:50001/ctyun/ctyunos/ctyunos-${version}/update/$arch/
+enabled=0
+gpgcheck=1
+gpgkey=file:///etc/pki/rpm-gpg/RPM-GPG-KEY-ctyunos
+priority=3
